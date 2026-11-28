@@ -6,9 +6,9 @@ publish: true
 
 --- 
 
-## Prezentácie
+## Úlohy - tabuľky
 
-- [Digitalizácia údajov](/slides/digitalizacia-udajov.pdf)
+- [Tabuľky](https://drive.google.com/drive/folders/13piV6MzvlgD483KleXzq3CfO17KdygRd?usp=sharing)
 
 ## Učivo
 
@@ -16,12 +16,12 @@ publish: true
 
 - [x] Základné pojmy informatiky
 - [x] Digitalizácia údajov
-- [ ] Hardvér počítača
+- [x] Hardvér počítača
 
 ### Kancelársky softvér
 
-- [ ] Práca s textom *(MS Word)*
-- [ ] Práca s prezentáciami *(MS Powerpoint)*
+- [x] Práca s textom *(MS Word)*
+- [x] Práca s prezentáciami *(MS Powerpoint)*
 - [ ] Práca s tabuľkami *(MS Excel)*
 
 ### Algoritmizácia
